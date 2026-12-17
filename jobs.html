@@ -3,12 +3,12 @@
 <header><section><a href="/">☼ SunsetXia</a><span>每日 09:00 计划检索 · 北京时间</span><h1>江苏事业编岗位</h1>健康服务与管理　/　南京优先 · 全省</section></header>
 <main><aside><label style="display:block;margin-bottom:14px;cursor:pointer"><input type="checkbox" id="nj"> 只看南京（含驻宁省属单位）</label><div id="filters"><button aria-pressed="true">全部</button><button>专业明确</button><button>大类待核</button><button>不限专业</button></div>
 <!-- 更新摘要 -->
-<p id="status">2026-12-17 · 首次检索，覆盖部分省属及市级公开信息，尚未逐一核查全省岗位表。</p>
+<p id="status">2026-12-17 · 本轮核实匹配 0 个。检索南京、驻宁省属和江苏其他城市的部分公告，未覆盖全省所有附件。</p><details open><summary>本轮核查记录</summary><p>检索范围包括健康服务与管理、公共管理类、公共卫生类和不限专业。</p><p><a href="https://jshrss.jiangsu.gov.cn/art/2026/12/10/art_78504_11872875.html">江苏“三支一扶”专项招聘</a> · 12 月 18 日 16:00 截止。核对岗位表 257 个岗位（南京 14 个），共招 268 人。仅限江苏 2026 年相应服务期满考核合格人员，须按原服务地及岗位类别报考，资格待确认，未计入匹配。</p><p><a href="https://www.njjy.gov.cn/cszwgk/zdgk/202612/P020261204616897133340.pdf#page=2">南京建邺区</a> · 专业大类吻合，但属于政府购岗。<br><a href="https://amr.nanjing.gov.cn/gkml/202612/t20261201_6052874.html">南京市市场监管局</a> · 12 月 11 日已截止。<br><a href="https://jshrss.jiangsu.gov.cn/art/2026/12/9/art_78506_11872307.html">南京交通职业技术学院</a> · 要求博士研究生。</p></details>
 <!-- 摘要结束 -->
 <small>只收录有官方编制依据、尚未截止的岗位。按工作地点优先展示南京岗位，各组按报名截止时间排序。请核对学位、工作经历及资格证等要求。</small></aside>
 <div id="rows">
 <!-- 岗位开始 -->
 <!-- 岗位结束 -->
 </div><article id="empty"><h2>暂未核实到符合条件的岗位</h2><p>检索范围有限，仍可能有未收录的公告。</p></article>
-<aside><h2>官方公告入口</h2><a href="https://jshrss.jiangsu.gov.cn/col/col78506/index.html">江苏省属事业单位招聘 ↗</a>　 <a href="https://jshrss.jiangsu.gov.cn/col/col93339/index.html">省属统考专题 ↗</a><p>“专业明确”指岗位表直接列出该专业。“大类待核”需结合该次招聘采用的专业目录确认。编外、劳务派遣和普通企业招聘不收录。</p></aside><footer>SunsetXia　·　<a href="/">返回首页</a></footer></main>
+<aside><h2>官方公告入口</h2><a href="https://jshrss.jiangsu.gov.cn/col/col78506/index.html">江苏省属事业单位招聘 ↗</a>　 <a href="https://jshrss.jiangsu.gov.cn/col/col93339/index.html">省属统考专题 ↗</a><p>“专业明确”包括直接列出专业，或公告采用的目录明确包含该专业且岗位接受整个大类。“大类待核”需结合该次招聘采用的专业目录确认。编外、劳务派遣和普通企业招聘不收录。</p></aside><footer>SunsetXia　·　<a href="/">返回首页</a></footer></main>
 <script>const buttons=document.querySelectorAll('button'),cards=[...document.querySelectorAll('#rows article')];const local=document.querySelector('#nj'),rank=c=>c.dataset.city==='南京'?0:1;cards.sort((a,b)=>rank(a)-rank(b)||Date.parse(a.dataset.end)-Date.parse(b.dataset.end));document.querySelector('#rows').append(...cards);local.onchange=()=>filter(document.querySelector('button[aria-pressed=true]'));function filter(b){buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));for(const c of cards)c.hidden=(local.checked&&rank(c)===1)||(b!==buttons[0]&&c.dataset.kind!==b.textContent)||Date.parse(c.dataset.end)<Date.now();document.querySelector('#empty h2').textContent=local.checked?'南京暂未核实到符合条件的岗位':'暂未核实到符合条件的岗位';document.querySelector('#empty').hidden=cards.some(c=>!c.hidden)}buttons.forEach(b=>b.onclick=()=>filter(b));filter(buttons[0])</script></html>
