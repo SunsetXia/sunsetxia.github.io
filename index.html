@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SunsetXia 的小站</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#343248;background:#faf6f1;font:16px/1.9 system-ui,sans-serif}a{color:inherit;text-decoration:none}header{height:100svh;min-height:540px;position:relative;isolation:isolate;color:white;text-align:center;display:grid;place-items:center;background:linear-gradient(#393859,#a06077 34%,#ffac79 68%,#523854)}svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}nav{position:absolute;top:20px;width:90%;display:flex;align-items:center;gap:clamp(14px,3vw,40px);font-size:14px}nav b{margin-right:auto;font:italic bold 22px Georgia}nav a:hover{text-decoration:underline}h1{font:normal clamp(56px,8vw,110px) Georgia;margin:0;letter-spacing:-.04em}header section{margin-bottom:20vh}header p{letter-spacing:.2em;margin:10px 0 36px;text-shadow:0 1px 5px #734353}section a{border:1px solid;border-radius:40px;padding:11px 27px;background:#492e4926;font-size:14px}section a:hover{background:#fff;color:#67394c}main{width:min(880px,90%);margin:65px auto}article,aside{background:white;padding:clamp(25px,5vw,60px);border-radius:18px;box-shadow:0 8px 36px #5530410c;margin-bottom:30px}small,time{color:#a95644;letter-spacing:.12em}h2{font:600 28px Georgia,serif;margin:12px 0 24px}summary{cursor:pointer;color:#994c42}aside a{border-bottom:1px solid #dcad99}footer{text-align:center;padding:24px;background:#373048;color:white;font-size:14px}@media(max-width:540px){nav b{font-size:17px}header p{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header id="home"><nav><b>☼ SunsetXia</b><a href="#home">首页</a><a href="#posts">文章</a><a href="#archive">归档</a><a href="#about">关于</a></nav>
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="halo"><stop stop-color="#fff6b9"/><stop offset="1" stop-color="#ff9852" stop-opacity="0"/></radialGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#ffa675"/><stop offset="1" stop-color="#533e66"/></linearGradient></defs>
+<circle cx="720" cy="607" r="284" fill="url(#halo)"/><circle cx="720" cy="607" r="61" fill="#fff1bd"/>
+<path fill="#aa5968" d="M0 430L265 497 342 490 560 604 647 630H810L985 550 1090 562 1320 445 1440 477V680H0"/>
+<path fill="url(#sea)" d="M0 630H1440V900H0Z"/>
+<path fill="#75435e" d="M0 484L195 521 320 575 423 590 604 634 0 655M1440 490L1200 531 1090 594 858 640 1440 669"/>
+<g stroke="#ffdf9f" stroke-linecap="round" opacity=".85" id="light"></g>
+<path fill="#453353" d="M0 533Q300 595 460 676L595 704 0 734M1440 552Q1260 613 1160 620L947 704 830 732 1440 766"/>
+<path fill="#29253f" d="M0 630Q260 688 400 799L690 900H0M1440 633L1090 763 977 790 770 900H1440"/>
+<path d="M858 471q11 -2 17 6q4 -11 17 -13M901 446q8 0 12 5q3 -7 11 -9" fill="none" stroke="#58364d" stroke-width="2"/>
+</svg>
+<section><h1>SunsetXia</h1><p>把日落和日常，写成一页页。</p><a href="#posts">⌄　开始阅读</a></section></header>
+<main id="posts"><article id="first"><small>随笔　 /　2026.12.17</small><h2>第一篇，留给日落</h2><p>日落最有意思的几分钟，常常在太阳消失以后。云的边缘还亮着，楼下的窗户一扇接一扇地亮起来。</p><details><summary>继续阅读</summary><p>想给这些容易错过的瞬间留个地方。也许是一张照片，一句刚读到的话，或者一个终于想明白的问题。</p><p>今天，先把这片晚霞放在首页。欢迎来坐坐。</p></details></article>
+<aside id="archive"><h2>文章归档</h2><time>2026.12.17</time>　<a href="#first">第一篇，留给日落</a></aside>
+<aside id="about"><h2>关于 SunsetXia</h2>这里是 SunsetXia 的个人小站，收藏生活随笔和学习笔记。<br><a href="https://github.com/SunsetXia">GitHub ↗</a></aside></main>
+<footer>© 2026 SunsetXia　<a href="#home">返回顶部 ↑</a></footer>
+<script>for(let i=0;i<105;i++){let x=720+Math.sin(i*43)*(12+i*.88),y=632+i*2.5,w=3+Math.abs(Math.cos(i*31))*(55-i*.42);document.querySelector('#light').insertAdjacentHTML('beforeend','<path d="M'+(x-w/2)+' '+y+'h'+w+'" stroke-width="'+(1+i%3)+'"/>')}</script></html>
